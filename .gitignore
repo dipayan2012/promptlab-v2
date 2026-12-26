@@ -1,0 +1,15 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+server/.env
+.env
+.DS_Store
+client/.env
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+.env
+.env.*
+!.env.example
