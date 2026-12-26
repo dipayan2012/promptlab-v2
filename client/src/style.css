@@ -118,3 +118,33 @@ h1 span{background:linear-gradient(90deg,#aa9bff,#6d9cff);background-clip:text;c
 .optimize-button.compact{width:auto;padding:0 15px;margin:0}
 @media(max-width:1100px){.page-content{padding:35px 25px}.topbar{padding:0 25px}.workspace-grid{grid-template-columns:1fr}.editor-panel,.result-panel{min-height:auto}.empty-result,.loading-result{min-height:380px}}
 @media(max-width:700px){.sidebar{transform:translateX(-100%);transition:transform .22s ease;width:260px}.sidebar.sidebar-open{transform:translateX(0)}.mobile-backdrop{display:block;position:fixed;inset:0;background:#0009;border:0;z-index:15}.main-area{margin-left:0}.topbar{height:62px;padding:0 17px}.mobile-menu-button{display:grid}.topbar-left{display:flex;align-items:center;gap:10px}.topbar-right{gap:10px}.status-pill{font-size:0}.status-dot{height:8px;width:8px}.page-content{padding:29px 16px 18px}.page-heading{align-items:flex-start;flex-direction:column;margin-bottom:22px}.page-heading h1{font-size:30px}.new-prompt-button,.clear-history-button{height:35px}.editor-panel,.result-panel{padding:17px}.workspace-grid{gap:13px}.panel-heading{margin-bottom:18px}.page-footer{gap:10px;line-height:1.5}.breadcrumb{font-size:10px}.mobile-close{display:grid;margin-left:auto}.brand{margin-bottom:30px}.history-date{font-size:8px}}
+
+/* About page */
+.about-page{max-width:1180px}
+.about-hero{display:flex;align-items:center;gap:27px;padding:38px;margin-bottom:32px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 90% 0%,rgba(111,91,225,.18),transparent 48%),linear-gradient(145deg,#151d33,#101727)}
+.about-avatar{width:104px;height:104px;flex:0 0 104px;border-radius:28px;display:grid;place-items:center;background:linear-gradient(145deg,#8068f2,#4f58bb);border:1px solid #a497ff66;color:#fff;font-family:Manrope,sans-serif;font-size:42px;font-weight:800;box-shadow:0 12px 38px #6859d744}
+.about-hero-copy{max-width:690px}
+.about-hero h1{margin-bottom:12px}
+.about-hero-copy>p{max-width:620px;color:#a4aec2;font-size:14px;line-height:1.8;margin-bottom:17px}
+.about-status{display:inline-flex;align-items:center;gap:8px;color:#a9b4c9;background:#1a2740;border:1px solid #2c3b59;border-radius:30px;padding:8px 12px;font-size:10px}
+.about-section{margin-bottom:25px}
+.about-section-heading{margin-bottom:17px}
+.about-section-heading h2,.about-lower-grid h2{font-family:Manrope,sans-serif;color:#edf0fa;font-size:21px;letter-spacing:-.6px;margin:0 0 8px}
+.about-section-heading>p,.about-lower-grid p{font-size:12px;line-height:1.8;color:#929db2;margin:0}
+.about-interest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.about-interest-card{padding:21px;min-height:185px}
+.about-interest-icon{width:39px;height:39px;border-radius:11px;display:grid;place-items:center;margin-bottom:17px}
+.about-interest-icon.purple{background:#29234e;color:#b4a6ff}
+.about-interest-icon.blue{background:#1d3150;color:#8dbbff}
+.about-interest-icon.green{background:#193c39;color:#70dfb8}
+.about-interest-card h3{font-size:13px;color:#e5e9f4;margin-bottom:8px}
+.about-interest-card p{font-size:11px;line-height:1.75;color:#8995ac;margin:0}
+.about-lower-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:15px}
+.about-project-card,.about-principles-card{padding:23px;min-height:205px}
+.about-lower-grid h2{margin:4px 0 10px;font-size:23px}
+.about-lower-grid h2 span{color:#a394ff}
+.about-project-button{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:10px 13px;border:1px solid #494477;border-radius:7px;background:#242044;color:#c9c0ff;font-size:10px;font-weight:600}
+.about-project-button:hover{border-color:#8878ef;background:#2b2652}
+@media(max-width:850px){.about-interest-grid{grid-template-columns:1fr}.about-interest-card{min-height:0}.about-lower-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.about-hero{align-items:flex-start;flex-direction:column;padding:23px;gap:20px}.about-avatar{width:78px;height:78px;flex-basis:78px;border-radius:22px;font-size:32px}.about-hero h1{font-size:30px}.about-section-heading h2,.about-lower-grid h2{font-size:19px}}
+

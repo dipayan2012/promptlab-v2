@@ -18,6 +18,7 @@ import {
   Sparkles,
   Trash2,
   WandSparkles,
+  UserRound,
   X,
   Zap
 } from "lucide-react";
@@ -388,6 +389,14 @@ function App() {
           <span className="nav-count">{history.length}</span>
         </button>
 
+        <button
+          className={`nav-item ${activeTab === "about" ? "active" : ""}`}
+          onClick={() => changeTab("about")}
+        >
+          <UserRound size={18} />
+          About me
+        </button>
+
         <div className="sidebar-divider" />
 
         <div className="sidebar-label">QUICK START</div>
@@ -455,7 +464,9 @@ function App() {
                   ? "Prompt history"
                   : activeTab === "templates"
                     ? "Template library"
-                    : "Prompt workspace"}
+                    : activeTab === "about"
+                      ? "About me"
+                      : "Prompt workspace"}
               </strong>
             </div>
           </div>
@@ -627,6 +638,117 @@ function App() {
                 ))}
               </div>
             )}
+          </div>
+        ) : activeTab === "about" ? (
+          <div className="page-content about-page">
+            <section className="about-hero panel">
+              <div className="about-avatar">D</div>
+              <div className="about-hero-copy">
+                <div className="eyebrow">
+                  <UserRound size={14} />
+                  THE DEVELOPER BEHIND PROMPTLAB
+                </div>
+                <h1>
+                  Hello, I'm a <span>developer (Hyper).</span>
+                </h1>
+                <p>
+                  I'm a young developer passionate about web development, AI,
+                  and building useful software. You can call me Hyper!
+                </p>
+                <div className="about-status">
+                  <span className="status-dot" />
+                  Learning, building, and improving
+                </div>
+              </div>
+            </section>
+
+            <section className="about-section">
+              <div className="about-section-heading">
+                <div className="eyebrow">
+                  <Sparkles size={14} />
+                  WHAT I'M INTERESTED IN
+                </div>
+                <h2>Curiosity turns into projects.</h2>
+                <p>
+                  I enjoy exploring technology and turning ideas into practical
+                  things people can use.
+                </p>
+              </div>
+
+              <div className="about-interest-grid">
+                <article className="panel about-interest-card">
+                  <div className="about-interest-icon purple">
+                    <FlaskConical size={20} />
+                  </div>
+                  <h3>Web development</h3>
+                  <p>
+                    Building websites and applications, learning how the
+                    frontend and backend work together.
+                  </p>
+                </article>
+
+                <article className="panel about-interest-card">
+                  <div className="about-interest-icon blue">
+                    <Sparkles size={20} />
+                  </div>
+                  <h3>Artificial intelligence</h3>
+                  <p>
+                    Exploring AI tools and ways to make software more useful
+                    and capable.
+                  </p>
+                </article>
+
+                <article className="panel about-interest-card">
+                  <div className="about-interest-icon green">
+                    <Lightbulb size={20} />
+                  </div>
+                  <h3>Building products</h3>
+                  <p>
+                    Taking an idea, experimenting with it, and improving it
+                    through real projects.
+                  </p>
+                </article>
+              </div>
+            </section>
+
+            <section className="about-lower-grid">
+              <article className="panel about-project-card">
+                <div className="eyebrow">
+                  <Zap size={14} />
+                  A PROJECT I'M BUILDING
+                </div>
+                <h2>Prompt<span>Lab.</span></h2>
+                <p>
+                  PromptLab helps turn rough AI instructions into clearer,
+                  more structured prompts. It is one of my projects for
+                  learning, experimenting, and building useful software.
+                </p>
+                <button
+                  className="about-project-button"
+                  onClick={() => changeTab("workspace")}
+                >
+                  Explore PromptLab <ArrowRight size={16} />
+                </button>
+              </article>
+
+              <article className="panel about-principles-card">
+                <div className="eyebrow">
+                  <Lightbulb size={14} />
+                  MY APPROACH
+                </div>
+                <h2>Learn. Build. Experiment. Improve.</h2>
+                <p>
+                  I believe the best way to grow as a developer is to keep
+                  learning, make things, test ideas, and improve with every
+                  project.
+                </p>
+              </article>
+            </section>
+
+            <footer className="page-footer">
+              <span>PromptLab <span className="footer-dot">·</span> About the developer</span>
+              <span>Built with curiosity <span className="footer-dot">✦</span></span>
+            </footer>
           </div>
         ) : (
           <div className="page-content">
