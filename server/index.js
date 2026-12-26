@@ -182,11 +182,14 @@ ${prompt.trim()}
 // Serve the React frontend
 app.use(express.static(clientDistPath));
 
-// Send React's index.html for website routes
-app.get("*", (req, res) => {
+// Handle frontend routes
+app.use((req, res, next) => {
+  if (req.path.startsWith("/api/")) {
+    return res.status(404).json({ error: "API route not found." });
+  }
+
   res.sendFile(path.join(clientDistPath, "index.html"));
 });
-
 app.listen(PORT, () => {
   console.log(`PromptLab running on port ${PORT}`);
 });
