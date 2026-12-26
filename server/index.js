@@ -1,9 +1,14 @@
+import path from "path";
+import { fileURLToPath } from "url";
 
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 
 dotenv.config();
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const clientDistPath = path.join(__dirname, "../client/dist");
 
 const app = express();
 const PORT = process.env.PORT || 4000;
@@ -174,6 +179,14 @@ ${prompt.trim()}
   }
 });
 
+// Serve the React frontend
+app.use(express.static(clientDistPath));
+
+// Send React's index.html for website routes
+app.get("*", (req, res) => {
+  res.sendFile(path.join(clientDistPath, "index.html"));
+});
+
 app.listen(PORT, () => {
-  console.log(`PromptLab API running at http://localhost:${PORT}`);
+  console.log(`PromptLab running on port ${PORT}`);
 });
